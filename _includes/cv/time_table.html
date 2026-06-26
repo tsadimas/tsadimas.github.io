@@ -55,6 +55,42 @@
                 {% endfor %}
               </ul>
             {% endif %}
+            {% if content.notes %}
+              <ul class="items">
+              <span class="item-title font-weight-bold">Notes</span>
+                <ul class="subitems">
+                {% for list_item in content.notes %}
+                  {% for subitem in list_item.contents %}
+                    <li><span class="subitem">{{ subitem.link }}</span></li>
+                  {% endfor %}
+                {% endfor %}
+                </ul>
+              </ul>
+            {% endif %}
+            {% if content.videos %}
+              <ul class="items">
+              <span class="item-title font-weight-bold">Videos</span>
+                <ul class="subitems">
+                {% for list_item in content.videos %}
+                  {% for subitem in list_item.contents %}
+                    <li><span class="subitem">{{ subitem.link }}</span></li>
+                  {% endfor %}
+                {% endfor %}
+                </ul>
+              </ul>
+            {% endif %}
+            {% if content.books %}
+              <ul class="items">
+              <span class="item-title font-weight-bold">Books</span>
+                <ul class="subitems">
+                {% for list_item in content.books %}
+                  {% for subitem in list_item.contents %}
+                    <li><span class="subitem">{{ subitem.book }}</span></li>
+                  {% endfor %}
+                {% endfor %}
+                </ul>
+              </ul>
+            {% endif %}
           </div>
         </div>
       </li>

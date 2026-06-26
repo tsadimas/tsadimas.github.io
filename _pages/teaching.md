@@ -1,8 +1,8 @@
 ---
 layout: teaching
-permalink: /teaching/
-title: teaching
-nav: false
+permalink: /courses/
+title: courses
+nav: true
 nav_order: 5
 ---
 
