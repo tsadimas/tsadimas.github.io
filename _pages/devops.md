@@ -30,7 +30,7 @@ nav: false
 - [Εκφώνηση](https://docs.google.com/document/d/1ar2iCJ1FxCK2DGvHEMW2PrXjVGQwLVRdgTD9A1KNeSY/edit?usp=sharing)
 - [Template](https://docs.google.com/document/d/1niBupWfiTwi-j_VRyien4tLK48bneuwvNb3DNrtNbAk/edit?usp=sharing)
 - [Δήλωση ομάδας](https://forms.gle/JyMPmte8Grnj4s4X9)
-- [Δηλωθείσες ομάδες](https://docs.google.com/spreadsheets/d/1WS1iGrCopcyoCxGLXLjmI2fOj8wGXGg3x3Ywj4tccQY/edit?usp=sharing)
+- [Δηλωθείσες ομάδες](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5oae88xdWeISU2Oac3yjRb9zv7qTuQnnEuYJWvQITS5gxFfW0-1VLorg57wSI4oZPH1foP0xi4TxU/pubhtml?gid=296214965&single=true)
 
 ## <i class="fas fa-book"></i> Books
 
