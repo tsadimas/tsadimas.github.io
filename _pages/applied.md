@@ -21,6 +21,10 @@ nav: false
 
 - [Υλικό διαλέξεων (Google Drive)](https://drive.google.com/drive/folders/1ydA8bwcw2dUupnliIV-2AuwIkRZkZKA9?usp=sharing)
 
+## <i class="fas fa-tasks"></i> Εργασίες
+
+- [Εκφώνηση εργασίας ενότητας Λειτουργικά Συστήματα](https://docs.google.com/document/d/1UGNGT6PrtRlhdBwKIXXSfnIG62FoQX_eyGeKlq0xQLo/edit?usp=sharing)
+
 ## <i class="fab fa-git-alt"></i> Git repos
 
 - [Flask playground](https://github.com/tsadimasteaching/flask-playground)
